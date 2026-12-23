@@ -14,6 +14,7 @@
   "download": "Download results as CSV",
   "url": "Link to CSV file",
   "paste": "Paste coordinates in two columns",
+  "csvFormat": "The first row must contain column names, for example x,y. Coordinates start on row 2. This applies to files, links, and pasted data.",
   "emptyResult": "Load coordinates to display the result.",
   "emptyTable": "No data to display.",
   "showAll": "Show all rows",

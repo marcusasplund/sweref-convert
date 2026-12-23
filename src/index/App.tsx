@@ -250,6 +250,12 @@ export default function App (): JSXElement {
                   </FormControl>
                 </Grid>
 
+                <Grid item xs={12}>
+                  <Typography variant='body2' sx={{ color: 'text.secondary' }}>
+                    {t('csvFormat')}
+                  </Typography>
+                </Grid>
+
                 <Grid item xs={12} md={4}>
                   <Box component='label' sx={{ display: 'block', width: '100%' }}>
                     <FileInput
@@ -289,6 +295,7 @@ export default function App (): JSXElement {
                   <FormControl fullWidth>
                     <TextField
                       label={t('paste')}
+                      placeholder={'x,y\n6373105,1316400\n6371176,1312784'}
                       variant='outlined'
                       multiline
                       rows={6}

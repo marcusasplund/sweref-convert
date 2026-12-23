@@ -14,6 +14,7 @@
   "download": "Ladda ned resultat som CSV",
   "url": "Länk till CSV-fil",
   "paste": "Klistra in koordinater i två kolumner",
+  "csvFormat": "Första raden måste innehålla kolumnnamn, till exempel x,y. Koordinaterna börjar på rad 2. Detta gäller för filer, länkar och inklistrad data.",
   "emptyResult": "Läs in koordinater för att visa resultatet.",
   "emptyTable": "Ingen data att visa.",
   "showAll": "Visa alla rader",
